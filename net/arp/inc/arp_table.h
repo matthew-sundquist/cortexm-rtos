@@ -21,11 +21,6 @@ typedef struct mac_addr
     uint8_t bytes[MAC_ADDR_LEN_BYTES];
 } mac_addr_t;
 
-typedef struct ipv4_addr
-{
-    uint8_t bytes[IPV4_ADDR_LEN_BYTES];
-} ipv4_addr_t;
-
 typedef struct arp_entry
 {
     ipv4_addr_t ip;

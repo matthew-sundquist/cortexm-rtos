@@ -1,8 +1,8 @@
 
-#include <arpa/inet.h>
 #include <string.h>
 #include <stddef.h>
 
+#include "inet.h"
 #include "arp.h"
 #include "frame.h"
 #include "assert.h"
